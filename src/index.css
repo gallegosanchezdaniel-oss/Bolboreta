@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-salmon-50: #fdf8f5;
+  --color-salmon-100: #f9ebe0;
+  --color-salmon-200: #f2d2bc;
+  --color-salmon-300: #eab492;
+  --color-salmon-400: #e5a47d; /* Color principal del logo */
+  --color-salmon-500: #db865d;
+  --color-salmon-600: #cc6d4b;
+  --color-salmon-700: #aa563f;
+  --color-salmon-800: #894738;
+  --color-salmon-900: #703c31;
+  --color-salmon-950: #3c1d18;
+}

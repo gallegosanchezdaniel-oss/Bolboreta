@@ -1,0 +1,7 @@
+{
+  "name": "Bolboreta Santa Cruz - Papelería en Oleiros",
+  "description": "Landing page optimizada para la papelería Bolboreta en Santa Cruz, Oleiros. Servicios de material escolar, fotocopias, juegos educativos y más.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
